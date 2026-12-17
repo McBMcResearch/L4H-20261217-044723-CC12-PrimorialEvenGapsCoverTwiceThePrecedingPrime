@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-044723-CC12-PrimorialEvenGapsCoverTwiceThePrecedingPrime",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "64d8c98527596cbf360204b1c96f16ddbeaf4bcb826c68bfb7912ae1709acaf9",
+      "source": {
+        "revision": "a929737147fed7a7edbbda9eb2199ad860dc815a",
+        "path": "README.md",
+        "sha256": "c084d1bdeba5dbe442948ed89e94bceb5eed63dfa8458be82d11dbf50101c4ab",
+        "authors": [
+          "Alphonse de Polignac"
+        ],
+        "locator": "Section 4, printed and PDF p. 13, the sentence attributing to de Polignac the conjecture of coverage up to twice the preceding prime for every index greater than one.",
+        "prior_credit": "Mario Ziller attributes the conjecture to Alphonse de Polignac. Ziller refutes the universal claim in Section 4 using the missing gaps at the sixth and eighth primorials in Table 1."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove or disprove in Lean the primorial-gap conjecture that Ziller attributes to de Polignac. For every integer $k>1$, every positive even integer $t\\le 2p_{k-1}$ belongs to $G_k$. Equivalently,\n$$2p_{k-1}\\le N_{\\min}(k)\\qquad\\text{for every }k>1.$$\n\nIn Section 4, Ziller writes, “De Polignac presumed $2\\cdot p_{k-1}\\le N_{\\min}(k)$[3] for $k>1$.”\n\nZiller’s Table 1 gives two counterexamples. At $k=6$, the gap $20$ is absent and the threshold is $2p_5=22$. At $k=8$, the gap $32$ is absent and the threshold is $2p_7=34$.",
+          "title": "Primorial coprime gaps up to twice the preceding prime (de Polignac’s conjecture as reported by Ziller)",
+          "value": "Formalizing the conjecture makes it possible to certify a missing even gap within the preceding-prime threshold and thereby refute the universal coverage assertion in Lean."
+        },
+        "zh": {
+          "statement": "在 Lean 中证明或否证 Ziller 归于德·波利尼亚克的素数连乘积间隔猜想。对每个整数 $k>1$，每个满足 $t\\le 2p_{k-1}$ 的正偶整数 $t$ 都属于 $G_k$。等价地，\n$$2p_{k-1}\\le N_{\\min}(k)\\qquad\\text{对每个 }k>1\\text{ 成立。}$$\n\nZiller 在第 4 节写道：“德·波利尼亚克猜测，当 $k>1$ 时，有 $2\\cdot p_{k-1}\\le N_{\\min}(k)$ [3]。”\n\nZiller 的表 1 给出了两个反例。当 $k=6$ 时，间隔 $20$ 缺失，而阈值为 $2p_5=22$。当 $k=8$ 时，间隔 $32$ 缺失，而阈值为 $2p_7=34$。",
+          "title": "素数连乘积的互素间隔是否覆盖至前一素数的两倍（Ziller 转述的德·波利尼亚克猜想）",
+          "value": "将这个猜想形式化后，可以在 Lean 中验证一个不超过前一素数两倍的正偶间隔确实缺失，从而否证对所有下标的覆盖断言。"
+        }
+      }
+    }
+  }
 }
